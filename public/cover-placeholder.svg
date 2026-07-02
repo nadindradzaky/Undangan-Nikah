@@ -1,0 +1,19 @@
+<svg width="1200" height="1600" viewBox="0 0 1200 1600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="1600" fill="#F5EDE0"/>
+  <rect width="1200" height="1600" fill="url(#bg)"/>
+  <ellipse cx="600" cy="560" rx="360" ry="320" fill="#C97A6D" fill-opacity="0.3"/>
+  <path d="M280 1220C280 1040 430 910 600 910C770 910 920 1040 920 1220V1600H280V1220Z" fill="#722F37" fill-opacity="0.9"/>
+  <circle cx="600" cy="520" r="180" fill="#F2D2B7"/>
+  <path d="M430 520C430 430 500 340 600 340C700 340 770 430 770 520V620H430V520Z" fill="#4A5D3B" fill-opacity="0.85"/>
+  <path d="M650 780C650 710 700 660 770 660H930V920H770C700 920 650 870 650 800V780Z" fill="#87A96B" fill-opacity="0.65"/>
+  <path d="M550 780C550 710 500 660 430 660H270V920H430C500 920 550 870 550 800V780Z" fill="#87A96B" fill-opacity="0.65"/>
+  <path d="M360 1320C460 1200 740 1200 840 1320" stroke="#F5EDE0" stroke-width="16" stroke-linecap="round"/>
+  <rect x="324" y="1368" width="552" height="120" rx="24" fill="#F5EDE0" fill-opacity="0.92"/>
+  <text x="600" y="1438" text-anchor="middle" fill="#722F37" font-family="Georgia, serif" font-size="62" font-weight="700">Caca &amp; Imam</text>
+  <defs>
+    <linearGradient id="bg" x1="120" y1="120" x2="1080" y2="1480" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F2D2B7"/>
+      <stop offset="1" stop-color="#87A96B"/>
+    </linearGradient>
+  </defs>
+</svg>
